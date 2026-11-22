@@ -1,4 +1,4 @@
-# Hi, I'm Gavin McArthur 👋
+# Hi, I'm Gavin
 
 I'm currently a student at BYU interested in entrepreneurship, AI, marketing, finance and machine learning.
 <br>
